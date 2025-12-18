@@ -5,6 +5,7 @@
 	import Hero from '$lib/components/hero/hero.svelte';
 	import Parner from '$lib/components/partner/parner.svelte';
 	import Service from '$lib/components/service/service.svelte';
+	import Teams from '$lib/components/teams/teams.svelte';
 	import Workprocess from '$lib/components/workprocess/workprocess.svelte';
 </script>
 
@@ -17,6 +18,7 @@
 	<Service />
 	<Casestudies />
 	<Workprocess />
+	<Teams />
 </main>
 
 <Footer />

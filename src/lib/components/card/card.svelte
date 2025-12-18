@@ -9,8 +9,6 @@
 	}
 
 	let { variant = 'primary' }: Props = $props();
-
-	let bg = 'bg-primary';
 </script>
 
 <div

@@ -28,11 +28,11 @@
 				<X />
 			</button>
 			<div class="flex flex-col gap-y-11 text-2xl">
-				<a class="nav-link" href="#about-us">About us</a>
-				<a class="nav-link" href="#service">Service</a>
-				<a class="nav-link" href="#usecase">Use Case</a>
-				<a class="nav-link" href="#pricing">Pricing</a>
-				<a class="nav-link" href="#blog">Blog</a>
+				<a class="nav-link w-fit" href="#about-us">About us</a>
+				<a class="nav-link w-fit" href="#service">Service</a>
+				<a class="nav-link w-fit" href="#usecase">Use Case</a>
+				<a class="nav-link w-fit" href="#pricing">Pricing</a>
+				<a class="nav-link w-fit" href="#blog">Blog</a>
 			</div>
 			<a class="text-md mt-10 btn-secondary" href="#request">Request a Quote</a>
 		</div>
