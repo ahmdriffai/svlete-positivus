@@ -14,7 +14,7 @@
 </script>
 
 <div
-	class="card flex max-w-96 rounded-4xl border {variant === 'primary'
+	class="card-shadow flex max-w-96 rounded-4xl border {variant === 'primary'
 		? 'bg-primary'
 		: variant === 'secondary'
 			? 'bg-secondary'
@@ -46,16 +46,3 @@
 	</div>
 	<img src={Service1} alt="" class="w-36" />
 </div>
-
-<style>
-	.card {
-		box-shadow: 0px 11px 0px -5px rgba(0, 0, 0, 1);
-		-webkit-box-shadow: 0px 11px 0px -5px rgba(0, 0, 0, 1);
-		-moz-box-shadow: 0px 11px 0px -5px rgba(0, 0, 0, 1);
-	}
-	.card:hover {
-		box-shadow: 0px 11px 0px -3px rgba(0, 0, 0, 1);
-		-webkit-box-shadow: 0px 11px 0px -3px rgba(0, 0, 0, 1);
-		-moz-box-shadow: 0px 11px 0px -3px rgba(0, 0, 0, 1);
-	}
-</style>
